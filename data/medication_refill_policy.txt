@@ -1,0 +1,99 @@
+MEDICATION REFILL POLICY
+Document ID: DOC-005
+Last Updated: January 2024
+Issued By: General Care Hospital — Pharmacy & Clinical Operations
+
+---
+
+OVERVIEW
+
+This policy governs the process for requesting, reviewing, and approving medication refills for patients of General Care Hospital and its affiliated clinics. Timely medication management is essential to patient health outcomes, and this policy is designed to balance patient convenience with clinical safety.
+
+STANDARD REFILL REQUEST PROCESS
+
+1. Patients may request medication refills through the following channels:
+   - Patient Portal (patient.generalcarehospital.org) — available 24/7
+   - Mobile App — GeneralCare app
+   - Phone: Call your prescribing physician's office during business hours
+   - Telehealth visit (for eligible medications — see below)
+   - In-person visit
+
+2. Allow at least 72 hours (3 business days) for refill requests to be processed.
+
+3. Refill requests submitted via portal or app will receive a confirmation notification when the prescription is approved or denied.
+
+4. Refills are typically sent electronically to the pharmacy of your choice on file. Notify the office if you have changed pharmacies.
+
+CONTROLLED SUBSTANCES REFILL POLICY
+
+Controlled substances (Schedule II–V medications, including opioids, benzodiazepines, stimulants) are subject to stricter regulations:
+
+1. Schedule II substances (e.g., oxycodone, Adderall, Ritalin) CANNOT be refilled. A new prescription must be issued at each visit. These require an in-person evaluation in most states.
+
+2. Schedule III–V substances may be refilled with limitations. Most states allow up to 5 refills within 6 months of the original prescription date.
+
+3. Prescriptions for controlled substances require an active patient-provider relationship. Patients must have an in-person visit within the past 12 months to be eligible for controlled substance prescriptions via telehealth in most states.
+
+4. Early refill requests for controlled substances (before 75% of the days' supply is used) will not be processed except in documented emergencies (e.g., lost or stolen medication with police report).
+
+5. Patients on long-term controlled substance therapy must complete a Medication Management Agreement and periodic urine drug screening as directed by their provider.
+
+TELEHEALTH REFILL ELIGIBILITY
+
+Medication refill requests may be reviewed and approved during telehealth visits under the following conditions:
+
+1. The medication is already prescribed and the patient has an established relationship with the prescribing provider.
+2. The medication does not require an in-person physical examination or diagnostic testing for safe continuation.
+3. The patient's condition is stable and well-controlled on the current medication.
+4. The refill is not for a Schedule II controlled substance.
+
+Medications commonly approved for telehealth refills include:
+- Antihypertensives (blood pressure medications)
+- Statins (cholesterol medications)
+- Thyroid medications
+- Oral contraceptives
+- Non-controlled antidepressants and anti-anxiety medications (SSRIs, SNRIs)
+- Antihistamines and allergy medications
+- Diabetes medications (non-insulin, stable patients)
+
+Medications that typically require an in-person visit for refills:
+- Insulin and injectables requiring dose adjustment
+- Anticoagulants (warfarin, requires INR monitoring)
+- Any medication requiring lab work or physical examination
+- Controlled substances (Schedule II)
+
+NEW PRESCRIPTIONS
+
+New prescriptions (not refills) generally require an in-person or telehealth evaluation depending on the nature of the condition and the medication type. New prescriptions for controlled substances always require an in-person evaluation.
+
+MEDICATION RUNNING OUT — EMERGENCY SITUATIONS
+
+If a patient is at immediate risk of running out of a critical medication:
+
+1. Contact the prescriber's office immediately and explain the urgency.
+2. For after-hours emergencies, call the on-call nurse line at 1-800-NURSE-ON.
+3. The pharmacist may be able to provide an emergency supply (usually a 72-hour supply) of certain non-controlled medications in documented emergency situations.
+4. Do not abruptly stop certain medications (e.g., blood pressure, seizure, or psychiatric medications) without guidance. Always call for assistance.
+
+PRIOR AUTHORIZATION FOR MEDICATIONS
+
+Certain medications require prior authorization from your insurance company before the pharmacy can dispense them:
+1. Our clinical team will submit prior authorization requests on your behalf.
+2. Allow 3–7 business days for insurance processing.
+3. You will be notified of approval or denial by phone or portal message.
+4. If denied, our team will explore alternative medications or assist with an appeal.
+
+MEDICATION SYNCHRONIZATION
+
+Patients taking multiple chronic medications can enroll in our Medication Synchronization Program, which aligns all refill dates so that all medications can be picked up on the same day each month. To enroll, contact your pharmacy or ask at your next appointment.
+
+DISPOSAL OF UNUSED MEDICATIONS
+
+Do not flush unused medications down the toilet or throw them in the trash. Use designated medication drop-off boxes located in our pharmacy lobby or visit the DEA's National Prescription Drug Take Back Program at www.dea.gov/takebackday.
+
+CONTACT
+
+Pharmacy Department: 1-800-PHARMA-GC
+Prescription Refill Line (automated): 1-800-REFILL-GC
+Hours: Monday–Friday 8am–6pm, Saturday 9am–2pm
+After-hours nurse line: 1-800-NURSE-ON

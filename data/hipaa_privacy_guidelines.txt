@@ -1,0 +1,97 @@
+HIPAA AND PATIENT PRIVACY GUIDELINES
+Document ID: DOC-004
+Last Updated: January 2024
+Issued By: General Care Hospital — Compliance & Legal Department
+
+---
+
+OVERVIEW
+
+The Health Insurance Portability and Accountability Act of 1996 (HIPAA) establishes national standards to protect individuals' medical records and other personal health information. General Care Hospital is fully committed to complying with HIPAA regulations and protecting the privacy and security of all patient health information.
+
+WHAT IS PROTECTED HEALTH INFORMATION (PHI)?
+
+Protected Health Information (PHI) is any information that can be used to identify a patient and relates to their health condition, healthcare services received, or payment for healthcare. PHI includes:
+- Patient name, address, date of birth, phone number, email address
+- Social Security Number and medical record numbers
+- Dates of service, admission, or discharge
+- Photographs or any other identifying data
+- Health conditions, diagnoses, treatment records
+- Lab results, prescriptions, and test results
+- Insurance and billing information
+
+PATIENT RIGHTS UNDER HIPAA
+
+Under HIPAA, all patients have the following rights:
+
+1. Right to Access: Patients have the right to view and obtain copies of their medical records within 30 days of a request. A $0.25 per-page fee may apply for paper copies.
+
+2. Right to Amend: Patients may request corrections to inaccurate or incomplete information in their health records. The hospital has 60 days to respond.
+
+3. Right to Accounting of Disclosures: Patients may request a list of instances where their PHI was shared for purposes other than treatment, payment, or healthcare operations.
+
+4. Right to Restrict Disclosures: Patients may request restrictions on how their PHI is used or disclosed. The hospital must comply if the request involves restricting disclosure to a health plan for services the patient paid for in full.
+
+5. Right to Confidential Communications: Patients may request that communications be made in a specific way (e.g., call a cell phone only, send mail to a P.O. box).
+
+6. Right to Notification of Breach: Patients must be notified if their PHI is involved in a breach that compromises its privacy or security.
+
+7. Right to File a Complaint: Patients may file a complaint with our Privacy Officer or directly with the U.S. Department of Health and Human Services (HHS) Office for Civil Rights without fear of retaliation.
+
+HOW WE USE AND SHARE PHI
+
+We may use and share your PHI for the following purposes without requiring your separate written authorization:
+
+- Treatment: Sharing information with physicians, nurses, and other providers involved in your care.
+- Payment: Billing your insurance company and processing payments for services rendered.
+- Healthcare Operations: Quality improvement, staff training, auditing, legal compliance, and administrative functions.
+
+For all other uses — including marketing, sale of information, or sharing with non-healthcare entities — we require your written authorization, which you may revoke at any time.
+
+SPECIAL CATEGORIES OF SENSITIVE INFORMATION
+
+Certain categories of health information receive additional protection under state and federal law:
+- Mental health and psychiatric records
+- Substance use disorder treatment records (42 CFR Part 2)
+- HIV/AIDS status
+- Reproductive health information
+- Genetic information (GINA)
+
+These records require explicit patient authorization before disclosure, even for treatment purposes in many states.
+
+MINIMUM NECESSARY STANDARD
+
+Hospital staff are only permitted to access, use, or share the minimum amount of PHI necessary to accomplish the intended purpose. Staff access to patient records is role-based and logged in our Electronic Health Record (EHR) system.
+
+SECURITY MEASURES
+
+General Care Hospital implements the following safeguards to protect PHI:
+- Administrative: Staff training, privacy policies, access management protocols
+- Physical: Locked record rooms, workstation controls, visitor access restrictions
+- Technical: Encryption of electronic PHI, secure login credentials, audit logs, firewall protection
+
+DATA BREACH NOTIFICATION
+
+In the event of a data breach involving unsecured PHI:
+- Patients will be notified within 60 days of discovery.
+- If the breach affects more than 500 individuals, the media and HHS will also be notified.
+- Breach notification will include a description of what happened, the type of information involved, and steps patients can take to protect themselves.
+
+STAFF OBLIGATIONS
+
+All hospital employees, contractors, and volunteers who access PHI must:
+- Complete annual HIPAA training
+- Sign a confidentiality agreement
+- Never share patient information with unauthorized individuals
+- Report any suspected privacy violations to the Privacy Officer immediately
+- Never access records of family members, friends, or celebrities unless directly involved in their care
+
+BUSINESS ASSOCIATES
+
+Third parties who perform services on our behalf and have access to PHI (e.g., billing companies, IT vendors) must sign a Business Associate Agreement (BAA) and are held to the same HIPAA standards as the hospital.
+
+CONTACT
+
+Chief Privacy Officer: privacyofficer@generalcarehospital.org
+HIPAA Compliance Hotline (anonymous): 1-800-HIPAA-01
+HHS Office for Civil Rights: www.hhs.gov/ocr

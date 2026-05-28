@@ -1,0 +1,104 @@
+TELEHEALTH CONSULTATION GUIDELINES
+Document ID: DOC-006
+Last Updated: January 2024
+Issued By: General Care Hospital — Digital Health & Telehealth Services
+
+---
+
+OVERVIEW
+
+Telehealth at General Care Hospital allows patients to consult with licensed healthcare providers remotely using video, phone, or secure messaging. This document outlines the guidelines for telehealth eligibility, technical requirements, scheduling, and conduct of virtual visits.
+
+WHAT IS TELEHEALTH?
+
+Telehealth (also called telemedicine or virtual care) refers to the delivery of health-related services using telecommunications technology. At General Care Hospital, telehealth includes:
+- Video consultations via the secure patient portal or mobile app
+- Phone consultations for patients without video capability
+- Asynchronous messaging for non-urgent clinical questions
+
+ELIGIBLE CONDITIONS FOR TELEHEALTH
+
+Telehealth is appropriate for many, but not all, medical conditions. The following conditions and visit types are generally suitable for telehealth:
+
+Suitable for Telehealth:
+- Follow-up visits for stable chronic conditions (hypertension, diabetes, asthma, hypothyroidism)
+- Minor acute illness: cold, flu, mild urinary tract infection, sore throat, pink eye
+- Mental health therapy sessions and psychiatric medication follow-ups
+- Prescription refill consultations (see Medication Refill Policy, DOC-005)
+- Dermatology consultations via photo/video for rashes, acne, and non-urgent skin concerns
+- Nutritional counseling and care coordination
+- Review of test results and imaging reports
+- Pre-operative and post-operative check-ins (when no physical exam is needed)
+- Chronic pain management follow-ups (non-controlled substances)
+
+Not Suitable for Telehealth (Requires In-Person Visit):
+- Chest pain, difficulty breathing, or cardiac emergencies — call 911
+- Severe abdominal pain or suspected appendicitis
+- Fractures, dislocations, or significant injuries
+- Conditions requiring physical examination (e.g., abdominal mass, lymph node assessment)
+- Conditions requiring diagnostic tests performable only in person (e.g., blood draws, cultures)
+- First-time prescription of controlled substances
+- Pediatric well-child visits requiring growth measurement and physical exam
+
+TECHNICAL REQUIREMENTS
+
+For a successful telehealth visit, patients need:
+1. Device: Smartphone, tablet, or computer with a camera and microphone
+2. Internet: Stable internet connection (minimum 1 Mbps upload and download)
+3. Software: Compatible browser (Chrome, Firefox, Edge, Safari) or the GeneralCare mobile app
+4. Environment: A private, well-lit location where you can speak freely
+
+If you do not have access to video capability, phone-only consultations may be available for certain visit types. Contact the scheduling team in advance.
+
+SCHEDULING A TELEHEALTH APPOINTMENT
+
+1. Log in to the Patient Portal or GeneralCare app.
+2. Select "Schedule Appointment" and choose "Telehealth / Virtual Visit."
+3. Select your preferred provider and available time slot.
+4. Complete pre-visit questionnaire and consent forms at least 30 minutes before the appointment.
+5. You will receive a link or call-in number to join the visit at the scheduled time.
+
+Telehealth appointments are available Monday through Friday, 8am–7pm, and Saturday 9am–2pm. After-hours urgent telehealth is available 24/7 for acute minor illness through our On-Demand Virtual Urgent Care service.
+
+CONDUCT OF THE TELEHEALTH VISIT
+
+1. Join the virtual visit room 5 minutes before the scheduled time.
+2. Ensure your camera and microphone are functioning correctly.
+3. The provider will verify your identity, confirm your date of birth, and review your current medications and reason for visit.
+4. Be prepared to describe your symptoms clearly and show any visible concerns on camera if relevant.
+5. A visit summary and any prescriptions or orders will be sent to you via the portal within 2 hours of the visit.
+
+PRIVACY AND CONFIDENTIALITY
+
+All telehealth sessions are conducted over encrypted, HIPAA-compliant video platforms. Patients should conduct telehealth visits from a private location. Do not conduct telehealth visits in public spaces, from shared devices, or in the presence of unauthorized individuals unless you have provided explicit consent.
+
+Recording of telehealth sessions by patients is not permitted without written consent of the provider.
+
+TELEHEALTH AND PRESCRIPTIONS
+
+Providers may prescribe non-controlled medications during a telehealth visit when clinically appropriate. Medication refill requests may be reviewed and approved during a telehealth visit if the criteria in the Medication Refill Policy (DOC-005) are met. Prescriptions will be sent electronically to your pharmacy on file.
+
+For controlled substances: most states require at least one prior in-person visit before a provider can prescribe controlled substances via telehealth. Post-pandemic telehealth flexibilities may apply in certain jurisdictions; verify with your provider.
+
+CONSENT FOR TELEHEALTH
+
+Before your first telehealth visit, you will be asked to sign a Telehealth Informed Consent form acknowledging:
+- The limitations of telehealth compared to in-person care
+- Your right to refuse telehealth and request an in-person alternative
+- That telehealth is not a substitute for emergency care
+- Privacy and recording policies
+
+INSURANCE COVERAGE FOR TELEHEALTH
+
+Most major insurance plans, including Medicare and Medicaid, now cover telehealth visits. Coverage and cost-sharing (copays, deductibles) vary by plan. Verify telehealth coverage with your insurer before scheduling. Self-pay telehealth visits are available at reduced rates starting at $49 per visit.
+
+ON-DEMAND VIRTUAL URGENT CARE
+
+For immediate acute concerns that do not require emergency care (cold, flu, minor infection, minor allergic reaction), patients can access our On-Demand Virtual Urgent Care service with wait times typically under 20 minutes. Available 24 hours a day, 7 days a week through the GeneralCare app.
+
+CONTACT
+
+Telehealth Support Line: 1-800-TELECARE
+Email: telehealth@generalcarehospital.org
+Technical Support: 1-800-TECH-GCH
+On-Demand Virtual Urgent Care: Available in the GeneralCare app (24/7)
